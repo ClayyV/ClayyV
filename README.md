@@ -1,6 +1,6 @@
 # Olá, eu sou o Guilherme 👋
 
-🎮 Estudante de **Jogos Digitais** e desenvolvedor de jogos 2D.
+🎮 Estudante de **Jogos Digitais** e desenvolvedor de jogos 2D e 3D.
 Gosto de transformar mecânicas clássicas em projetos jogáveis, cuidando tanto da lógica (máquinas de estado, IA de inimigos, sistemas de save) quanto do *game feel* (screen shake, partículas, feedback de dano).
 
 ## 🛠️ Ferramentas
